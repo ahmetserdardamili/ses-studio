@@ -1,0 +1,32 @@
+SES STUDIO V7 — TARİHÎ MÜZİK RESTORASYONU
+
+Başlat: SesStudio_v7.exe (bu klasörde). Eski V6 ve önceki sürümler korunur.
+ai_models klasörü yerel yapay zekâ motorlarının kod, ağırlık ve Python
+ortamlarını içerir; EXE ile aynı konumda kalmalıdır.
+
+1. Video indir sekmesine bağlantıyı yapıştır, klasör ve biçimi seç, indir.
+   Yerel bir müzik/video dosyasını doğrudan + Dosya aç ile de yükleyebilirsin.
+2. Restorasyon ekranında motor seç:
+   • Müzik korumalı DSP: AR darbe onarımı, ince çıtırtı ve spektral azaltma.
+   • Klasik FFmpeg: daha kuvvetli klasik filtre ayarları.
+   • Aalto tarihî kayıt AI: iki aşamalı U-Net, 44.1 kHz mono tahmin,
+     orijinal stereo farkını koruyan yerel 48 kHz işleme.
+   • Sony SAMECFM AI: deneysel üretken tarihî müzik onarımı, yalnızca
+     yerel kurulum doğrulanmışsa etkin. Eksik ayrıntıları tahmin edebilir.
+3. AI model etkisi %0–100 arasında ayarlanabilir. Önce 12 sn deneme yap.
+4. Tam kaydı temizle. A = orijinal, B = seçili sonuç, C = A-B farkı.
+   C sadece gürültü olmayabilir: duyulan müzikal ayrıntıya dikkat et.
+   Oynat/duraklat, durdur, ±5 sn, imleç ve RMS eşleme kontrolleri mevcut.
+5. Sonuç geçmişi aynı kaynak için son beş tam işlem sonucunu tutar.
+   Bir kaydı seçerek B ve C'yi değiştir. Yeni dosya/uygulama kapanınca
+   geçici geçmiş silinir. Saklamak istediğin her sonucu dışa aktar.
+6. Spektrogram ve ayrıntılı kalite raporunu aç. Gürültü azalma, RMS,
+   korelasyon ve kırpılmış örnek sayıları müzik kalitesi puanı değildir.
+7. Beğendiğin sonucu FLAC/WAV/MP3 (video kaynağında MP4) olarak kaydet.
+   Orijinal dosya değişmez. Çalışma biçimi 48 kHz stereo 16-bit PCM'dir.
+8. Yapay zekâ işlemleri yerel; video indirme internet gerektirir.
+   Model durumu yenile düğmesi dosya kontrolü yapar; model indirmez.
+   AI motoru hazır değilse temizleme düğmeleri kapalı tutulur.
+9. Sony ve SAME-L model lisanslarına ai_models/sony/same_l/LICENSE.md ve
+   upstream kaynak klasörlerinden ulaş. Model ağırlıklarını ayrı dağıtmadan
+   önce ilgili lisans ve kullanım koşullarını kontrol et.

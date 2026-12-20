@@ -1,0 +1,16 @@
+# Local model artifacts and personal audio
+ai_models/aalto/
+ai_models/sony/
+.SesStudio_*/
+v6_local_tests/
+v7_local_tests/
+__pycache__/
+*.pyc
+*.wav
+*.flac
+*.mp3
+*.mp4
+*.mkv
+*.part
+*.log
+.env
